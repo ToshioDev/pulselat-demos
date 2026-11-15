@@ -8,6 +8,8 @@ import json
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 BASE = Path(__file__).resolve().parent
 
 CONFIGS = {
